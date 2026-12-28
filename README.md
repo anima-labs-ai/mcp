@@ -1,5 +1,7 @@
 # @anima-labs/mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-anima-labs-ai-mcp-c149e4f3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-anima-labs-ai-mcp-c149e4f3)
+
 MCP (Model Context Protocol) server for Anima -- 58 tools across 10 categories for AI agent communication, identity, and security.
 
 ## Hosted vs local (which one do I want?)
